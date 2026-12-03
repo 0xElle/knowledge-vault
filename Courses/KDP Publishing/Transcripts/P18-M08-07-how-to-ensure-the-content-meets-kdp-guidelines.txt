@@ -1,0 +1,11 @@
+# P18-M08-07-how-to-ensure-the-content-meets-kdp-guidelines
+(medium.en, auto-transcribed; duration 3.3 min)
+
+[00:00] Welcome to this training where I will be showing you how to make sure that your e-book manuscript is safe before you publish your book. We have to make your manuscript is safe before we go ahead and upload it into KDP. So let's go ahead and take a look at the manuscript for book number R186. I'm going to go ahead and open the ebook manuscript, and it's right here. Now I'm going to navigate to prompts
+
+and audit the ebook manuscript. This prompt is the prompt we're gonna be using to make sure that our ebook manuscript is safe is safe for us to publish on KDP. So let me start by putting in the title of the book. So the title of the book is The Nursing Student's Guide to General Knowledge, A Concise Cheat Sheet of What Every Nursing Student Should Know. So I'm going to go ahead and put that in here. And now I'm going to go ahead and put in the output of, so here it is. And let's
+
+[01:56] me does the content deliver on the promises it says yes but not completely so it's saying that some things are not delivered so basically it does not deliver on a cheat sheet. And it's recommending the title to this because this title does not have the word cheat sheet in the title because the content does not actually have content that is aligned with the word cheat sheet in the title because we might have readers that are expecting a cheat sheet and they don't get it. So that's why we're going to go ahead and we are going to grab this title. And notice question four, it says, I do not see any obvious KDP policy violations. So it's saying it is safe to publish, right? So let's go ahead and grab this one.
+
+[03:00] going to be the new title that we're going to be using. And I'm going to make a note that the title has been revised. And I'm also going to replace the title from here and putting it into here.
+

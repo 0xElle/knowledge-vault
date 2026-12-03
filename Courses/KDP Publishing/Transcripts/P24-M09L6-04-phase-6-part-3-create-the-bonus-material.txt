@@ -1,0 +1,7 @@
+# P24-M09L6-04-phase-6-part-3-create-the-bonus-material
+(medium.en, auto-transcribed; duration 1.9 min)
+
+[00:00] Welcome back to this training. So far we created the front matter and the back matter. But what could be missing? Well, what is missing is the workbook. Now, when people go on Audible and they buy your audiobook, they can also get an accompanying PDF as a bonus. Having a special PDF that everyone gets access to after they buy your audiobook can be really helpful. Why don't we go ahead and create a 30-day workbook associated with our audiobook? going to go and we're going to select Claude-Sonnet 5.0. I'm going to say create a 30-day workbook that goes along with our audiobook. 5,000 plus words. So this is really good as supplementary content. That way when you submit this audiobook to ACX you'll also email ACX and tell them,
+
+[01:09] hey I want this PDF to be available post-purchase anyone who gets this audiobook will also get this accompanying PDF and this is gonna be the PDF and on the cover of your audiobook you can also include a nice badge that says 30-day workbook included so this is something really nice to include with every single one of your audiobooks it's not included in the actual audiobook narration it's literally just a PDF that people are access to after they buy your
+

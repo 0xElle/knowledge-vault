@@ -1,0 +1,5 @@
+# P29-M09L11-01-how-to-fix-the-page-numbers-on-a-narrator-manuscript
+(medium.en, auto-transcribed; duration 0.8 min)
+
+[00:00] Hello, and welcome to this training video where I will be showing you how to fix the page numbers. So as you can see the page number here in the bottom right corner doesn't make sense. So what we're going to do is we're going to go ahead and delete the page number. Then we're going to zoom in, copy and paste this period and let's add the page page number, right here in the middle in between the two periods. So now that my mouse pointer is there, I'm going to select options page numbers. And let's do start at zero. There we go. So the first page should not have a page number and the page number will start here. this is how it would look like.
+

@@ -1,0 +1,9 @@
+# P13-M05L2-10-how-to-resize-an-audiobook-cover-into-an-ebook-cover
+(medium.en, auto-transcribed; duration 2.2 min)
+
+[00:00] In this video training, I will be showing you how to convert an audiobook cover into an e-book cover. Let's open the Canva link that contains the audiobook cover. Now, on the top left corner, we are going to click on resize, and we are going to resize it to these dimensions, 1600 by 2560 pixels. and resize. Now we are making a copy of this and then we are res because we do not want to change the original. As you can see, this is mostly completed. We just need to remove these very ugly looking black spots here. So I'm going to just move the image slightly here. Now this can be improved by making it a little bit bigger. So someone doesn't have to squint in order to read it. There we go, and there we go.
+
+[01:06] Now this is also kind of small, so I'm going to select it and I'm just going to select this here to make it bigger so that way someone doesn't have to squint to read it. And this logo I'm also going to increase. There we go. And there you have it. That is how you make the ebook cover. And now we are going to download and put the link into Trello. I'm downloading the jpeg. I'm going to go to Trello. I'm going to type in ebook cover. and here I will add the link to the Canva with edit access enabled and I will also upload the ebook cover as well. Hit save. And that is how you convert an audiobook cover into an ebook cover. You want to resize different things and you want to make sure there's no black bars in this
+
+[02:06] location, so it should look very nice.
+

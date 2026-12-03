@@ -1,0 +1,9 @@
+# P41-M15-04-statistics-part-4
+(medium.en, auto-transcribed; duration 2.7 min)
+
+[00:00] Welcome to part four, which is using AI to help you in your analysis of statistics.. So that way you can look at your data and get meaningful information from it. And that way you can make decisions based on that meaningful information instead of going in the dark and making just wild educated guesses. So here's an example of how I used an AI agent to help me figure out a meaningful statistic. I told the AI agent, as you can see titles so i had a whole row of different books and i said the total amount amount of sales per page and the average number of sales per page so i was analyzing my batches my books i have over in this account at this time i had approximately 450 books 450 audio books and i told the ai analyze the books in
+
+[01:04] batches of 50 based on chronological order. So I wanted to see if I was on average making more money and if I was then it means that I'm getting better as a publisher because ideally every batch of 50 books I'm making a little bit more on average than the last batch of 50 books. So that just shows I'm growing as a publisher. And this is the data that it displayed.
+
+Another useful tool is to just download all your sales, all your analytics straight from ACX. You can download the analytics for all your audio books and then just upload it into chat GPT and ask it for recommendations ask what should my next book be so as you can see in the screenshot i went ahead and i just uploaded my sales analytics and i said based on this data what are the best niches and keywords to publish in so acx does allow you to export your sales data as a csv file and therefore very easy for you to just upload into ai and Hey, look at this, study this, tell me the best niche, tell me the best keywords that that I should publish my next books in.
+

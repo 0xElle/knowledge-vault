@@ -1,0 +1,9 @@
+# P13-M05L2-07-always-be-updating-the-cover-art
+(medium.en, auto-transcribed; duration 2.2 min)
+
+[00:00] Hello and welcome to this training. I want to show you guys how you should be always improving the cover art on your audiobooks. Just today I was looking at my book and I decided that I really like this cover. I think that this cover has way too much clutter. There's too much things happening here, and overall, it just feels like it's AI generated. It's just too much of the random asked the Gen AI to give me a different cover concept and it did. So notice that this little diamond shaped logo is on here and that really just gives it a way that it's AI generated. And we don't want our audiobook cover to look AI generated so all I did was I went ahead and I uploaded it into Canva and I just took the eraser tool and I just went
+
+[01:13] here and I was able to erase it that way. So now this cover in my opinion, it looks a lot better than my existing cover and it's cleaner, it looks a little bit more prestigious. So here's what we're going to do. I'm going to go ahead and I'm going to download this cover and I'll just, just re-upload it again, make sure it's 2,400 by 2,400. It's always good to actually name the files correctly and I'll just go ahead and upload it right onto here. So that will make it much nicer than before. By the way, sometimes ACX will reject an audiobook cover if it has these borders on the sides. Sometimes they let it go through, sometimes they don't. So it's better to not have borders just because you don't want ACX to reject the
+
+audiobook cover, then you have to go through the whole process again.
+

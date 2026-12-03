@@ -1,0 +1,9 @@
+# P17-M07L3-01-publish-upload-via-ingramspark-com-part-1
+(medium.en, auto-transcribed; duration 1.5 min)
+
+[00:00] Now that we've finally created the EPUB format of the ebook, we are going to publish it through a publishing platform called IngramSpark.com, which will get it live on Amazon. Let's go ahead and navigate to IngramSpark.com and the fastest way to do that is through the Chrome bookmark. Add a title. Now, I'm already logged in, so it's going to take me straight to adding a title. This is actually really easy and self-explanatory. Just read what it says
+
+we
+
+[01:00] We're going to say yes,, I own the copyrights to this. No, does not include any of. Any of the above. We're going to put no artificial intelligence. Fantastic. Now, when you are putting in the name of the author. I just want you to know to not make any typos or spelling mistakes for the name of the author or the name of the book just because it's very hard to fix this later if you make a mistake.
+

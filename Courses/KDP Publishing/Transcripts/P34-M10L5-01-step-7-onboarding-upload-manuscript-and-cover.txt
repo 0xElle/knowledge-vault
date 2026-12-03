@@ -1,0 +1,7 @@
+# P34-M10L5-01-step-7-onboarding-upload-manuscript-and-cover
+(medium.en, auto-transcribed; duration 1.3 min)
+
+[00:00] Welcome to this training. Training where I will be showing you Step 7, Onboarding. Now that the narrator has went ahead and accepted the offer, you'll get a notification right here. So this tells you, hey, this narrator accepted the project. So at this point, you're going to navigate to My Projects and you'll see that it will say Send Manuscript. So there's two things that we need to do right away. We have to upload the cover art that's 2400 by 2400 pixels and we need to upload the manuscript, all right? So the other thing is that once we upload the manuscript and the cover, we're going to tell the narrator, hey, it's been uploaded, you are free to get started. Now, also keep Keep in mind, the narrator accepted the project.
+
+So what we want to do is we want to update our database to reflect that. So Social Skills for Kids with Autism, going to go ahead and find this audiobook in my database and just simply change the status to in production.
+

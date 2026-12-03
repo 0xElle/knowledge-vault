@@ -1,0 +1,9 @@
+# P24-M09L6-03-phase-6-part-2-creating-an-about-the-author
+(medium.en, auto-transcribed; duration 2.7 min)
+
+[00:00] Welcome back and in this video I'm going to be showing you how to create an About the Author section. So we already created in our text, we created the front matter, we created the creating an About the Author section is that you must make sure that you have the same About the Author section every time you create a book with this author as the pen name. You must use an exact same About the Author section for every book with this author name. Because if you don't, people are going to be really upset when the About the Author author is dramatically different between different books. So let's go ahead and do that right now. And I'm going to go ahead and ask the AI to create an About the Author, but we also
+
+[01:10] want to make sure that this About the Author section is congruent with the forward. Because sometimes the forward will talk about this author, and we don't want it to create any contradictions between what was into play. If you're really organized, the next time you create a book with this pen name, you'll be able to quickly swipe the about the author section and just quickly add it into your book. So make sure you're organized, make sure that you have some sort of database or spreadsheet where you keep track of all the the pen names you published under and that way you could see if you already have an about the author section for this pen. So here is the about the author, and that is what we're going to be including after the back matter will
+
+[02:27] be the last thing that we'll have in the back matter, will be this about the author section, and for those of you if you want to take it a step further you could also have the AI mentioned the other books and buy the same pen
+

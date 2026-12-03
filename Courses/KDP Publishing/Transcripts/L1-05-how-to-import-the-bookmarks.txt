@@ -1,0 +1,5 @@
+# L1-05-how-to-import-the-bookmarks
+(medium.en, auto-transcribed; duration 0.6 min)
+
+[00:00] And it will take you to this Google Drive folder called Initial Setup. There, just right-click and select Download, and it will download the Chrome bookmarks. After that, go ahead and open your Chrome profile. Click on these three dots on the top right corner, select Bookmarks, and select Import Bookmarks and Settings. Change this to Chrome HTML File and select Choose File. Go to Downloads and you will have the Chromebooks import.
+

@@ -1,0 +1,7 @@
+# P34-M10L5-02-step-8-approve-the-first-15-minutes
+(medium.en, auto-transcribed; duration 2.3 min)
+
+[00:00] In this step what we are going to be doing is approving the first 15 minutes that the narrator sent in. So if you navigate to your dashboard, you will see an email or a message notification that that will come in and it will tell you that the first 15-minutes are ready. So this is the message you should receive, ready for review, 15-minute sample. Also if you navigate to my projects in production, you will see this label that says approve first 15 minutes. If you filter by status, you will see it as well. And Creepypasta series presents true crime confessions 40 interviews with serial killer interview number 001 Ted Bundy he recounts his charm and cunning hiding monstrous acts behind a polite smile Ted Bundy one of the most
+
+[01:35] notorious serial killers in American history sits across from me with an unsettling copy. Now, does this have any mouse clicks? No. Mouth noises? No. Heavy accent? No. Is there an audio glitching sound? No. Is there. Is there a heavy background noise? Nope. So, this means that it is clear and we can approve the checkpoint. Now, the entire, the ability for the narrator to upload additional files will come up. Until you approve the first 15 minutes, the narrator will not be able to upload any additional audio files. But once he approved the first 15 minutes, he will then be able to upload additional files.
+

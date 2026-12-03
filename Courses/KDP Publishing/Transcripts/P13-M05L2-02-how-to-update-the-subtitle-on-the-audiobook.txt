@@ -1,0 +1,9 @@
+# P13-M05L2-02-how-to-update-the-subtitle-on-the-audiobook
+(medium.en, auto-transcribed; duration 2.0 min)
+
+[00:00] Welcome back, and in this video I'm going to show you guys how to update the subtitle on your cover art. So, let's take a look at the appropriate subtitle for this audiobook. The subtitle should be a collection of daily stoic quote annotations for beginners. However, if we look at our subtitle, it's actually incorrect. So ACX is going to reject this cover because the subtitle is not accurate here. It has to be the exact subtitle. Here it says daily stolen quotes. And over here it says a collection of daily stolen quotes. So we need to adjust it. So as you can see, I use the eraser tool and now we're just going to manually put in. In the subtitle ourselves, just like that. Notice how it's still hard to read.
+
+So what we can do is we can just use a different color that has a high contrast between the font color and the background. So you can see the background is dark, which is why we need to have a font color that is light. And there we go. So this text isn't that easy to read, but it does give it, it a prestigious type of look. All right, now let's go ahead and label this as version two because we don't want to confuse it with version one. I'm going to download this image and we're going to update the audiobook cover art. I'm hitting on edit audiobook, edit cover art, upload file, audiobook version two. So again, as a reminder, the subtitle on the audiobook must match the subtitle on the cover art. Otherwise you will be rejected from ECX.
+
+[01:53] So you'll just have to resub You do not get a strike for that, but you just have to resubmit it. And there we go. Simple as that.
+

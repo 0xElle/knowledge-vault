@@ -1,0 +1,17 @@
+# P33-M10L4-04-step-6-how-to-send-an-offer-to-a-narrator-manual-or-with-an-ai-agent
+(medium.en, auto-transcribed; duration 6.0 min)
+
+[00:00] Welcome to this training where I will be showing you how to send an offer to a narrator. Now you're going to need the following things. You have to have the name of the narrator, the word count of the manuscript and the name of the publishing company that you are publishing the audio book with. Now if you don't have one, you can either make it up, of course, with the advice of your lawyer, or you can just use your pen name instead. take a look at our example. In this case, I'm going to send an offer to a narrator for my book, The 48 Laws of Persuasive Power. Now this will be the title of the audiobook, but the title of the ebook will be The Psychology of Dark Manipulation. Now I know that the title of the audiobook is not the same as the title of the ebook. And
+
+I want you to know that once the audiobook is submitted, then I will email ACX and tell them to change the title to what I want it to be. Alright, so do we have all of our requirements? So we have the narrative, the publishing company or imprint that we're publishing under, and we have the work out. So let's go ahead and navigate to our prompt that we're going to use for our AI agent. you could do this manually if you want to. I personally like to save time so I use an AI agent. So under tools I have a select file for AI agents and I have a particular bookmark just for sending an offer to a narrator. Now I'm gonna copy and paste this right here into my AI agent chat log and I'm just gonna fill out this information. The audiobook is this because I'm going to be sending written by Mark
+
+[01:58] Cohen. Send author to K.M. Sol. Is that how I spell his name? S-A-U-L? Yeah, S-A-U-L. And that is the imprint for publisher name and word count will be 15,000 words. and I'm going to hit execute and as you can see it is going to execute everything on my screen. Just to make sure this works let me select Claude Sonnet because that's the one that before it got the message, but it eventually did it.
+
+[03:12] you just want to take that precaution of checking
+
+with them on from sales. And that is is what it should say. It should, it should not say anything else It should not say royalty share plus, which would mean that you would have to pay them on top of the royalty share and it shouldn't say paper production. So this is exactly what it just say 50% royalties from sales.
+
+[04:32] audiobook has been
+
+[05:32] narrator can be really helpful
+

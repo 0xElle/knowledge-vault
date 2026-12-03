@@ -1,0 +1,5 @@
+# P49-B04-03-how-to-add-immersive-edition-part-2-export-settings
+(medium.en, auto-transcribed; duration 1.0 min)
+
+[00:00] Welcome back to part 2, and we're going to be exporting this audio file with the correct settings. So, my narrator was using stereo, so we're going to make sure that stereo is selected. For quality, we need 122 kbps. And for the sample rate, we need 44100. and we're going to make sure to double-check that it's 44-100, 192 kbs, and bitrate keep it as constant. So now we're going to export, and as I said earlier, this audio file will be something that we could use in the future. just put it in wherever we want, when we want a serious intense theme for two hours.
+

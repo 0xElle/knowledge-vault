@@ -1,0 +1,5 @@
+# P35-M11L1-02-updating-notion-to-show-that-the-audiobook-has-been-submitted
+(medium.en, auto-transcribed; duration 0.6 min)
+
+[00:00] Once we submit an audiobook, I'm going to just Once we submit an audiobook, I'm going to just do control F and just look for it really quickly right here and just change the updates to it has been submitted. Then I will go into here and change it to submitted. And now that I did that, you will see that if I scroll up and click on completed, you will see that the audiobook will come up as the first one up here as submitted.
+

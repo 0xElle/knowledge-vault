@@ -1,0 +1,13 @@
+# P18-M08-04-check-2-what-to-check-before-finalizing-the-epub-for-the-ebook
+(medium.en, auto-transcribed; duration 2.9 min)
+
+[00:00] Hello and welcome to the next series of safety checks that you should do when you are creating the EPUB version of your manuscript that you're going to be uploading into KDP. So you want to ask yourself, is my book just a collection of affiliate links and the purpose of my book is just to promote a service. And that is the case, then the book can get blocked block because it doesn't have enough enough value to justify its existence on its own. It must have significant value in the e-book itself. And if you add an affiliate link or a QR code, it should not be the purpose of that book.
+
+Avoid creating content that has extreme content, so I'm not going to go into specifics. There's certain types of extreme content that is not allowed on the KDP platform and can get your book and account terminated. All right, next thing, is your content just AI slop? Does it just copy and paste from Chat GPT and without human editing? So if that's the case, it's a very high risk behavior and that can get you terminated. Another thing is, is your content too low quality? If it's too low quality, it creates a disappointing customer experience and that can get the book blocked. And if you have enough blocks, especially over a short period of time, can get terminated for that as your content off topic. So is your title on one thing and the content is something else.
+
+[01:30] Right? So I, as I said,
+
+If your book is nonfiction, does it include the what, why, and how? So sometimes AI, if you're using AI to write the book, which I do not recommend, it's very risky, but if you are, one thing that AI will often do is that it will talk without actually providing real substance. So it may talk about the topic and discuss what's included in a topic and and explain all the categories of that topic and how to learn about that topic. But it won't actually give you the information in that topic, if you know what I mean. So it will talk about everything around the topic, but it won't talk about actual substance. So if the content is missing the point where it's all style and no substance, that's low quality content.
+
+[02:41] sometimes the AI just jibberish technical gibberish it sounds cool and sophisticated but it doesn't actually say anything a real value so if that is the case and that's low quality content
+

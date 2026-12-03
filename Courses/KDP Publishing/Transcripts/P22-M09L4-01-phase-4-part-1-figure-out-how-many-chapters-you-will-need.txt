@@ -1,0 +1,9 @@
+# P22-M09L4-01-phase-4-part-1-figure-out-how-many-chapters-you-will-need
+(medium.en, auto-transcribed; duration 2.0 min)
+
+[00:00] Welcome to phase four, creating the table of contents. Now, I want to explain this phase first before we jump in and do it together. So the first thing I want you to understand is when you are creating the table of contents, you have to understand how many chapters you want. And how many chapters you want depends on how big your book is. Again, as I said earlier, if your book is 50,000 words and every chapter created is 1,000 words, then you'll need around 48 chapters because then you'll have 48,000 words. And you'll have the front matter being 1,000 and the back matter being 1,000. However, if your book is, let's say, 100,000 words, then you're going to need around 98 chapters because then chapters together are going to be 98,000 words
+
+[01:07] and then you'll have the front matter as a thousand
+
+you'll need less chapters. You may also be using a particular model of AI like Grok which can generate 1,500 or 2,000 words per chapter. So if that's the case then you need to do some really basic math and look at what is the average amount of content that is generated with your AI per chapter and then based on that you could decide how many chapters will it take for you to reach your target word count.
+

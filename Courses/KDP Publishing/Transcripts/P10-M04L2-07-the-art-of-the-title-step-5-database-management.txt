@@ -1,0 +1,7 @@
+# P10-M04L2-07-the-art-of-the-title-step-5-database-management
+(medium.en, auto-transcribed; duration 1.0 min [re-run without VAD: low word density])
+
+[00:00] Step number five, database management. Once you create the titles for your book, you must include them in your database. Whichever database you have, it could be a database that you create yourself, have one column where you just have some sort of ID number for your book so it's easy to identify, have another column for the title of your e-book, and another column for the title of your audiobook. If you ever make changes to the title, be be sure to update your database as well, because the goal is to make it. easily accessible. That information has to be something that you can find really quickly. So if you're going to look up the title of your audiobook, look, you need to find it right away in your database.
+
+So keep that in mind. Update the title in your database if the title ever changes.
+

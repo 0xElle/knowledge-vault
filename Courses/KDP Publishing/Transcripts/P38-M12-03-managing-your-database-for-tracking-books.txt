@@ -1,0 +1,17 @@
+# P38-M12-03-managing-your-database-for-tracking-books
+(medium.en, auto-transcribed; duration 4.4 min)
+
+[00:00] Hello and welcome to this training where I will be showing you how to keep track of
+
+connected to any bundle.
+
+So the reason why it's important to keep track of all this is because when you have a team of writers that work for you, even if they work part-time, , even if you only hire them once a month occasionally, you
+
+[01:00] John Smith. So they'll know, oh, hey, I was assigned to write this book right here. This one, I would never assign it because it says this is the bundle edition. as you can see in column J it says is this a bundle so I wrote down that book number R197 is the bundle edition and therefore it does not require an e-book manuscript because it's just a collection of other books now I might have them do a 100-word preface but that's a whole other story now this book right here, R196 and R195, these are volumes in the series and you can see that that it's labeled as such. And I also have a link to the ebook manuscript just for easy reference in case I want to upload it someplace else. Now we always want to bundle the ebook and also the
+
+[02:00] audiobooks. Let's navigate to the audiobook part of our database.. Just by clicking down here here, and you can see that it's very, very well organized. So as you can see, R195, I wrote down that this narrator manuscript has been completed and I added a link to the narrator manuscript right here. This book is 41,000 words. And then you can see R196 isavi volume in the series. So, it does require a narrator manuscript. So if my employee comes in and has access to my database, he'll go in, he'll take a look and he will know, hey, I need to create the narrator manuscript for this book. Now for book R197, I made a clear selection here that says a bundle edition does not require a narrator. Combined with R195 and R196. So my employee knows when he's accessing
+
+[03:09] my database, he's going to know, hey, I need to make a narrator manuscript for this book because it's the bundle edition. Now, when you are doing things at scale and you have have hundreds of books or even dozens of books, it's really easy to just get overwhelmed and lose track of which books are part of a series, which ones are standalone volumes that are not included in anything, and which books are the bundle edition. So you need to have everything clearly labeled so it's really easy for your team members to come in and help you manage your business because they know what is what. And you yourself, yourself, you may forget, let's just say that I did not have this column. So now, because I don't have, let's say I don't have this column
+
+narrator manuscript, let me go and create one. And I might forget that this is a bundle edition and it doesn't require one. So that's why clearly labeling things as bundle editions can really save you some time in the future.
+

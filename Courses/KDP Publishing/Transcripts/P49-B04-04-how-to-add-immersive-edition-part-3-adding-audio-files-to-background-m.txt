@@ -1,0 +1,19 @@
+# P49-B04-04-how-to-add-immersive-edition-part-3-adding-audio-files-to-background-m
+(medium.en, auto-transcribed; duration 6.0 min)
+
+[00:00] Welcome back to this training. In the last video we created two hours of background music just by looping the same eight minutes of music together over and over and over. And we exported it as you can see this is two hours of background music. Alright, fantastic. So now we're going to put our audiobook files into this background music. And we're only going to export it two hours
+
+at a time because that's the limit allowed by ACX. All right, fantastic. So I'm going to go ahead and open Audacity. And all I'm going to do is just drag and drop this background music right right here. Here are the audio files for our audiobook. And The audiobook is just around hours at length, and we have 12 audio files. So I'm going to assume that roughly six of these audio files are going to be two hours. And I'm just drag and drop them in here. And let's see if my prediction is correct, because we can only export two hours at a time, because that is the limit set by ACX. So there we go. Book 2, and book 3, and book 4, and book 5, and book 6. Oh, look at that. So I was right. It was just under 2 hours. As you can see here it says 2 hours.
+
+[01:51] Alright, so now, let me just join all of this together. We're going to consolidate, join clips, and there we go. So now, this is actually way too long. The background music is way too long. and we're going to try to make it, we only want 4 seconds of it playing after the narration ends. So let's see. So the narration. So I'm going to just select this and move it to be 4 seconds after. I'm zooming in. So this will end. What time does this end? So this ends at one hour, 53, 53 minutes, 40 seconds. And this ends at one hour, 53 minutes, and 55 seconds. So this is way too long. We're going to need to modify it to be one hour, 53 minutes, and 44 seconds will be a better adjustment. So, let's modify that a little bit. Let me just right-click, select split clip, and hit
+
+[03:09] delete here. So, let's see if you were able to reach our metric. And we were. So, that's pretty awesome. Now, this, as you can, as you just heard a moment ago, the background music is way too loud. So, just listen to this. It's so loud it's really distracting. So, we're going to try to make it a lot less loud because we need it to be barely noticeable, so let's try negative 20 and if you look down here into our instructions, I talk about lowering the volume so the background music is not distracting, I said effect volume and question amplify negative 20, so let's see if this actually works. Just gonna wait 15 seconds while I'm drinking my coffee. Alright, let's see, let's hear how it sounds. I'm not that happy
+
+[04:22] with this because you can hear some instrumental music playing. You can And here are some vocals in the background, and this is supposed to be just instrumental music. Let's complain. They are well transported or treated. They only care that the ship delivers them safely to the shore. I think it's fine. It's mostly instrumental music, probably. Just want to make sure that this is indeed only four seconds. So yeah, so there we go. As you can see in the bottom of your screen, this ends at one minute, 53 seconds and one minute, 53 minutes and 40 seconds, and this ends at 1 hour, 53 minutes and 44 seconds. So it's good. And now we're going to have, at the beginning. All right, I'm going to leave it as is. All right, I think this is fine.
+
+So, let's keep this as is, and we're going to export this. So this would, this is going to be our first batch. Export audio for 44, 100 hertz, constant 192 Kbps stereo and hit export.
+
+[05:26] So I'm going to call this file. Oh, a
+
+edition part one. And there we go. So I'm just going to wait a little bit of time for it to be exported.
+

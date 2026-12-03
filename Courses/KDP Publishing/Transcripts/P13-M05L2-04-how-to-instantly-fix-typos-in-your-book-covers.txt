@@ -1,0 +1,7 @@
+# P13-M05L2-04-how-to-instantly-fix-typos-in-your-book-covers
+(medium.en, auto-transcribed; duration 0.9 min)
+
+[00:00] Hello everyone, welcome to this training where I will be showing you how to quickly fix your typos on your covers. That can be a word that is misspelled, like this one right here. It should be discipline. Or maybe you want to use the author name for something else. Here's the fastest way to do that. So all you have to do is just upload the image to Gemini and tell it exactly what you want Gemini to do. clear, specific, and comprehensive with your instructions. So, what I did was I said fix the typo, and as you can see, Gemini went ahead and it fixed the typo. If I would tell it to swap the ultra name with a different name, it would go ahead and do that. And in regards to this logo, that's something you can easily remove on Canva. Just watch
+
+my other video where I talk about how to remove the logo.
+

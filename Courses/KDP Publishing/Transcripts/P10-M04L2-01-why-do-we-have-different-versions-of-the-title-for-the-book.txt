@@ -1,0 +1,19 @@
+# P10-M04L2-01-why-do-we-have-different-versions-of-the-title-for-the-book
+(medium.en, auto-transcribed; duration 7.1 min)
+
+[00:00] Hello, and welcome to this training where I will be explaining why do we create different versions of the title for different formats. And the following information is a trade secret, which means it's only valuable because few people know about it. Please avoid sharing this secret openly. A
+
+[01:26] have the e-book title being about elephants and the audiobook title being about a mystery
+
+I have the same ID number R134 for the book, despite it having slightly different titles for different format. So he has a different title for the ebook format and different title for the audiobook format. Why do we do it? Why do we create different titles for the Same Book?
+
+Our title has to accommodate those policies. KDP is incredibly strict. They're very strict. Our title has to be very strict. We're going to avoid promising too much in the title. using certain and. You said on ACX, they're incredibly relaxed. You could basically title your audiobook, almost to whatever you want and that's why our titles for ACX, for the audiobook version are going to really push boundaries. Now for the digital product version or the course version, if you want to call that, we're put up our audi a book on ACX to get on Audible, we sign up for an exclusivity agreement so that we get our 50% now that exclusivity agreement agreement means you cannot sell your audiobook anywhere else on any other
+
+[04:12] marketplace so you can't post it on Gumroad or eBay or Facebook marketplace and okay so that being said if you do you want to create the course version, then you need to change the title and, and the content. So, that way, violating the exclusivity agreement. So even though it's the same book, the same concept, will have different titles depending on which platform you publishing it on. So here's another example. So, on I looked here, I published this ebook, and I didn't want to use the phrase, the methods of the Simba, because that's an exact match to a public domain work. And on KDP, when you use a public domain work in your title title, the book will often just get flagged and blocked, and then you you.
+
+And then you have to deal with risk management. So I don't want to deal
+
+. . . but the audi-book version I went ahead and I just titled it whatever. So here the e-book version is because it's just a place holder for us to be able to do what we really want to do which The audiobook version is two hours and eight minutes. That is roughly 20,000 words, a lot more than just 15 pages. Just another thing to keep in mind. Here's another example. On the left, you have the ebook format and you have the ebook version of the title. It says, how to learn vocabulary from the GMAT. It's just 15 pages. In the right side, you have the audiobook format and the audiobook version of the title. It's called the 1,000 most common GMAT vocabulary words. And notice how the audiobook is promising 1,000 vocabulary words.
+
+[06:20] Meanwhile, the e-book version is not able to promise that, because it's only 15 pages. So the e-book version of the title has to play it safe. It has to say, this is a short guide, because it is short. You don't want to over-promise in the title and under-deliver in the content, because then the book can get blocked. That's why we're promising little in the eBook title. This is something you could write, create, write, and publish in an hour. Versus this, the audiobook version, that narrator manuscript, it will take you an an hour to make it, but it will take a narrator two months to narrate it. So, just different strategies for different platforms.
+

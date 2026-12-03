@@ -1,0 +1,9 @@
+# P17-M07L3-02-publish-upload-via-ingramspark-com-part-2
+(medium.en, auto-transcribed; duration 2.3 min)
+
+[00:00] After you put in in in in in in in in in in in in in in in
+
+to adult for the description, we can grab it from the book's Page count we said was 202, it's right here, 262. Now for pricing, just put 999, and the rest of the prices will auto-populate automatically. Publication date put today, make sure it says yes. Now, just go ahead and navigate to the correct folder to find the correct file. So I know it says Pre-EPUB, but if you look at the client, this is actually an EPUB. This is a mistake here. It's supposed to be, it's supposed to be called an EPUB. So this is the, EPU even though it says pre-EPUB it's actually .EPUB. I just didn't change the name. Now we're going to upload the cover. Here it is. and just hit continue, hit continue again. This ISBN number, let's go ahead and save it
+
+[01:51] because we're going to need it. Again, and check this complete submission. And we are live. So now we're going to make sure that it says published. Here we're going to select published. And also on Notion, we're going to make sure that the status has been changed to published. And that is that. Congratulations, you have published your book through IngramSpark, and it will go live in around 24 hours on Amazon.
+
